@@ -307,6 +307,27 @@ document.addEventListener('DOMContentLoaded', function() {
         window.open('tel:+254702248984', '_blank');
     });
 
+    // FAQ Accordion Functionality
+    const faqItems = document.querySelectorAll('.faq-item');
+    
+    faqItems.forEach(item => {
+        const question = item.querySelector('.faq-question');
+        
+        question.addEventListener('click', () => {
+            const isActive = item.classList.contains('active');
+            
+            // Close all other FAQ items
+            faqItems.forEach(otherItem => {
+                otherItem.classList.remove('active');
+            });
+            
+            // Toggle current item
+            if (!isActive) {
+                item.classList.add('active');
+            }
+        });
+    });
+
     // New Tent Orders Functionality
     let currentStep = 1;
     let orderData = {
@@ -449,6 +470,67 @@ document.addEventListener('DOMContentLoaded', function() {
         if (e.key === 'Escape' && document.getElementById('orderModal').style.display === 'block') {
             closeOrderModal();
         }
+    });
+
+    // Live Chat Functionality
+    const liveChatBtn = document.getElementById('liveChatBtn');
+    const liveChatModal = document.getElementById('liveChatModal');
+    const chatCloseBtn = document.getElementById('chatCloseBtn');
+    const whatsappChatBtn = document.getElementById('whatsappChatBtn');
+    const phoneChatBtn = document.getElementById('phoneChatBtn');
+    const emailChatBtn = document.getElementById('emailChatBtn');
+
+    // Open chat modal
+    liveChatBtn.addEventListener('click', function() {
+        liveChatModal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+    });
+
+    // Close chat modal
+    chatCloseBtn.addEventListener('click', function() {
+        liveChatModal.classList.remove('active');
+        document.body.style.overflow = 'auto';
+    });
+
+    // Close chat modal when clicking outside
+    liveChatModal.addEventListener('click', function(e) {
+        if (e.target === liveChatModal) {
+            liveChatModal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+    });
+
+    // Close chat modal on escape key
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && liveChatModal.classList.contains('active')) {
+            liveChatModal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+    });
+
+    // Chat option buttons
+    whatsappChatBtn.addEventListener('click', function() {
+        const message = "Hello Hemashe Tents! I'd like to get more information about your tent services.";
+        const encodedMessage = encodeURIComponent(message);
+        const whatsappUrl = `https://wa.me/254702248984?text=${encodedMessage}`;
+        window.open(whatsappUrl, '_blank');
+        liveChatModal.classList.remove('active');
+        document.body.style.overflow = 'auto';
+    });
+
+    phoneChatBtn.addEventListener('click', function() {
+        window.open('tel:+254702248984', '_blank');
+        liveChatModal.classList.remove('active');
+        document.body.style.overflow = 'auto';
+    });
+
+    emailChatBtn.addEventListener('click', function() {
+        const subject = 'Inquiry about Tent Services';
+        const body = "Hello Hemashe Tents,\n\nI'm interested in your tent services and would like to get more information.\n\nPlease contact me with details.\n\nThank you!";
+        const mailtoUrl = `mailto:pinakleorgltd@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        window.open(mailtoUrl, '_blank');
+        liveChatModal.classList.remove('active');
+        document.body.style.overflow = 'auto';
     });
 });
 

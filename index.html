@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hemashe Tents - Premium Tents for Every Occasion</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="gallery-enhanced.css">
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
@@ -22,6 +23,7 @@
                     <li><a href="#gallery" class="nav-link">Gallery</a></li>
                     <li><a href="#hiring" class="nav-link">Hire Tents</a></li>
                     <li><a href="#new-orders" class="nav-link">Order Tents</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
                     <li><a href="#about" class="nav-link">About Us</a></li>
                     <li><a href="#contact" class="nav-link">Contact</a></li>
                 </ul>
@@ -50,42 +52,42 @@
             <h2 class="section-title">Our Tent Collection</h2>
             <p class="section-subtitle">Explore our diverse range of premium tents</p>
             <div class="gallery-grid">
-                <div class="gallery-item">
+                <div class="gallery-item" data-tent-index="0">
                     <img src="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=600&h=400&fit=crop" alt="Wedding Tent">
                     <div class="gallery-overlay">
                         <h3>Wedding Tents</h3>
                         <p>Elegant designs for your special day</p>
                     </div>
                 </div>
-                <div class="gallery-item">
+                <div class="gallery-item" data-tent-index="1">
                     <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=600&h=400&fit=crop" alt="Camping Tent">
                     <div class="gallery-overlay">
                         <h3>Camping Tents</h3>
                         <p>Durable and comfortable for outdoor adventures</p>
                     </div>
                 </div>
-                <div class="gallery-item">
+                <div class="gallery-item" data-tent-index="2">
                     <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=600&h=400&fit=crop" alt="Event Tent">
                     <div class="gallery-overlay">
                         <h3>Event Tents</h3>
                         <p>Perfect for corporate events and celebrations</p>
                     </div>
                 </div>
-                <div class="gallery-item">
+                <div class="gallery-item" data-tent-index="3">
                     <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=600&h=400&fit=crop" alt="Party Tent">
                     <div class="gallery-overlay">
                         <h3>Party Tents</h3>
                         <p>Spacious and stylish for any celebration</p>
                     </div>
                 </div>
-                <div class="gallery-item">
+                <div class="gallery-item" data-tent-index="4">
                     <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=400&fit=crop" alt="Luxury Tent">
                     <div class="gallery-overlay">
                         <h3>Luxury Tents</h3>
                         <p>Premium comfort for discerning clients</p>
                     </div>
                 </div>
-                <div class="gallery-item">
+                <div class="gallery-item" data-tent-index="5">
                     <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&h=400&fit=crop" alt="Custom Tent">
                     <div class="gallery-overlay">
                         <h3>Custom Tents</h3>
@@ -186,6 +188,136 @@
             </div>
         </div>
     </div>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <p class="section-subtitle">Find answers to common questions about our tent services</p>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What types of tents do you offer?</h3>
+                        <span class="faq-toggle">
+                            <i class="fas fa-plus"></i>
+                        </span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We offer a wide range of tents including wedding tents, camping tents, event tents, party tents, luxury tents, and custom tents. Each type is designed for specific purposes and can accommodate different group sizes from 2 to 500+ people.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How far in advance should I book a tent?</h3>
+                        <span class="faq-toggle">
+                            <i class="fas fa-plus"></i>
+                        </span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We recommend booking at least 2-4 weeks in advance for standard tents and 6-8 weeks for custom orders. During peak seasons (wedding season, holidays), we suggest booking 2-3 months ahead to ensure availability.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do you provide setup and teardown services?</h3>
+                        <span class="faq-toggle">
+                            <i class="fas fa-plus"></i>
+                        </span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we provide professional setup and teardown services for all tent rentals. Our experienced team handles everything from site preparation to final inspection. Setup typically takes 2-8 hours depending on tent size and complexity.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What happens if it rains on my event day?</h3>
+                        <span class="faq-toggle">
+                            <i class="fas fa-plus"></i>
+                        </span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>All our tents are weather-resistant and designed to handle rain, wind, and other weather conditions. We use high-quality materials with waterproof ratings and secure anchoring systems. In extreme weather, we may recommend additional safety measures.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can I customize the tent design and colors?</h3>
+                        <span class="faq-toggle">
+                            <i class="fas fa-plus"></i>
+                        </span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! We offer extensive customization options including colors, sizes, shapes, and branding. For custom tents, we work closely with you to create the perfect design that matches your vision and requirements.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What is included in the rental price?</h3>
+                        <span class="faq-toggle">
+                            <i class="fas fa-plus"></i>
+                        </span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our rental prices include the tent, setup, teardown, basic lighting, and delivery within our service area. Additional services like custom lighting, flooring, sidewalls, and extended delivery distances may incur extra charges.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do you offer delivery outside your local area?</h3>
+                        <span class="faq-toggle">
+                            <i class="fas fa-plus"></i>
+                        </span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we provide delivery services throughout Kenya. Delivery charges vary based on distance and tent size. Contact us with your location and requirements for a detailed quote including delivery costs.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What is your cancellation policy?</h3>
+                        <span class="faq-toggle">
+                            <i class="fas fa-plus"></i>
+                        </span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We offer flexible cancellation policies. Full refunds are available up to 7 days before the event. Cancellations within 7 days may incur a 50% charge, and cancellations within 48 hours may incur a 75% charge. We understand emergencies and work with clients on a case-by-case basis.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How do I get a quote for my event?</h3>
+                        <span class="faq-toggle">
+                            <i class="fas fa-plus"></i>
+                        </span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can get a quote by contacting us via WhatsApp, email, or phone call. Simply provide details about your event date, location, expected guest count, and any specific requirements. We'll respond within 24 hours with a detailed quote.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do you provide additional accessories and services?</h3>
+                        <span class="faq-toggle">
+                            <i class="fas fa-plus"></i>
+                        </span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we offer a wide range of accessories including lighting systems, flooring, sidewalls, heating/cooling units, sound systems, and decorative elements. We also provide event coordination services to ensure your event runs smoothly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <!-- About Section -->
     <section id="about" class="about">
@@ -387,13 +519,13 @@
             <p class="section-subtitle">Ready to start your tent project? Contact us today!</p>
             <div class="contact-content">
                 <div class="contact-info">
-                    <div class="contact-item">
-                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
-                        <div>
-                            <h3>Address</h3>
-                            <p>123 Tent Street, Outdoor City, OC 12345</p>
-                        </div>
-                    </div>
+                                         <div class="contact-item">
+                         <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                         <div>
+                             <h3>Address</h3>
+                             <p>Kisii Itumbe, Ogembo Mogonga Road, Kenya</p>
+                         </div>
+                     </div>
                     <div class="contact-item">
                         <div class="contact-icon"><i class="fas fa-phone"></i></div>
                         <div>
@@ -446,6 +578,7 @@
                         <li><a href="#gallery">Gallery</a></li>
                         <li><a href="#hiring">Hire Tents</a></li>
                         <li><a href="#new-orders">Order Tents</a></li>
+                        <li><a href="#faq">FAQ</a></li>
                         <li><a href="#about">About Us</a></li>
                         <li><a href="#contact">Contact</a></li>
                     </ul>
@@ -466,6 +599,56 @@
         </div>
     </footer>
 
+    <!-- Live Chat Button -->
+    <div class="live-chat-button" id="liveChatBtn">
+        <i class="fas fa-comments"></i>
+        <span class="chat-text">Chat with us</span>
+    </div>
+
+    <!-- Live Chat Modal -->
+    <div class="live-chat-modal" id="liveChatModal">
+        <div class="chat-modal-content">
+            <div class="chat-header">
+                <h3><i class="fas fa-headset"></i> Live Support</h3>
+                <button class="chat-close" id="chatCloseBtn">&times;</button>
+            </div>
+            <div class="chat-body">
+                <div class="chat-welcome">
+                    <p>👋 Hello! How can we help you today?</p>
+                    <p>Choose your preferred way to contact us:</p>
+                </div>
+                <div class="chat-options">
+                    <button class="chat-option whatsapp-chat" id="whatsappChatBtn">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p>Get instant responses</p>
+                        </div>
+                    </button>
+                    <button class="chat-option phone-chat" id="phoneChatBtn">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>Speak directly</p>
+                        </div>
+                    </button>
+                    <button class="chat-option email-chat" id="emailChatBtn">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>Send us a message</p>
+                        </div>
+                    </button>
+                </div>
+                <div class="chat-footer">
+                    <p><i class="fas fa-clock"></i> Available 24/7</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Kisii Itumbe, Ogembo Mogonga Road</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <script src="script.js"></script>
+    <script src="gallery-enhanced.js"></script>
 </body>
 </html>
